@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0d0d0d;
+      color: white;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: linear-gradient(to right top, #1a1a1a, #111);
+      overflow: hidden;
+    }
+
+    .card {
+      border: 2px solid #FFA500;
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 700px;
+      background: rgba(0, 0, 0, 0.4);
+      box-shadow: 0 0 25px rgba(255, 165, 0, 0.5), 0 0 60px rgba(255, 165, 0, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 35px rgba(255, 165, 0, 0.7), 0 0 80px rgba(255, 165, 0, 0.4);
+    }
+
+    h2 {
+      font-size: 32px;
+      color: #FFA500;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #FFA500;
+    }
+
+    p {
+      font-size: 18px;
+      color: #ddd;
+      line-height: 1.6;
+    }
+
+    strong {
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>About This Website</h2>
+    <p>This site was created by <strong>Chandraprasad M</strong> as a tribute to the Naruto anime. Explore the legendary characters and their journeys.</p>
+  </div>
+</body>
+</html>

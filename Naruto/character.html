@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Select a Character</title>
+  <style>
+    body {
+      margin: 0;
+      background-image: url('n,s,s,k image.jpg'); /* Replace with your actual image */
+      background-size: cover;
+      background-position: center;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+
+    .glow-outline {
+      background-color: black; /* Solid black background frame */
+      padding: 8px;
+      border-radius: 30px;
+      border: 2px solid #FFA500;
+      max-width: 420px;
+    }
+
+    .card {
+      background-color: rgba(0, 0, 0, 0.85);
+      padding: 40px;
+      border-radius: 25px;
+      text-align: center;
+      color: white;
+    }
+
+    h2 {
+      font-size: 30px;
+      color: #FFA500;
+      margin-bottom: 25px;
+      text-shadow: 0 0 5px #000;
+    }
+
+    .character-btn {
+      display: block;
+      margin: 15px auto;
+      padding: 14px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      background-color: #000;
+      color: #FFA500;
+      border: 2px solid #FFA500;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: 0.3s ease-in-out;
+      box-shadow: inset 0 0 15px rgba(255, 165, 0, 0.6); /* Inner glow effect */
+    }
+
+    .character-btn:hover {
+      background-color: #FFA500;
+      color: #000;
+      box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4); /* Dark inner glow on hover */
+      transform: scale(1.07);
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-outline">
+    <div class="card">
+      <h2>Choose Your Favorite Character</h2>
+      <a href="naruto.html" class="character-btn">Naruto Uzumaki</a>
+      <a href="sasuke.html" class="character-btn">Sasuke Uchiha</a>
+      <a href="sakura.html" class="character-btn">Sakura Haruno</a>
+      <a href="kakashi.html" class="character-btn">Kakashi Hatake</a>
+    </div>
+  </div>
+</body>
+</html>
